@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application</title>
+  <link rel="styleSheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Job Application Tracker</h1>
+    <p>Track your applications. Organize your career.</p>
+  </header>
+
+  <main class="container">
+    <section class="container">
+      <div class="card">
+        <h3>Total Applications</h3>
+        <h2 id="totalApplication">0</h2>
+      </div>
+
+      <div class="card">
+        <h3>Applied</h3>
+        <h2 id="appliedCount">0</h2>
+      </div>
+
+      <div class="card">
+        <h3>Interview</h3>
+        <h2 id="interviewCount">0</h2>
+      </div>
+
+      <div class="card">
+        <h3>Offers</h3>
+        <h2 id="offerCount">0</h2>
+      </div>
+
+    </section>
+
+    <section class="form-section">
+      <h2>Add Job Application</h2>
+      <form id="jobForm">
+        <input type="text" id="company" placeholder="company Name" required>
+        <input type="text" id="position" placeholder="job position" required>
+        <input type="date" id="applicationDate" required>
+
+        <select id="status" required>
+          <option value="">Select Status</option>
+          <option value="Applied">Applied</option>
+          <option value="InterView">Interview</option>
+          <option value="Rejected">Rejected</option>
+          <option value="Offer">Offer</option>
+        </select>
+
+        <button type="submit">Add Application</button>
+      </form>
+    </section>
+
+    <section class="applications">
+      <h2>My Applications</h2>
+
+      <input type="text" id="searchInput" placeholder="Search company or position...">
+
+      <div id="applicationList"></div>
+    </section>
+  </main>
+  
+</body>
+<script src="script.js"></script>
+</html>
