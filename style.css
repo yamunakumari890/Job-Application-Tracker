@@ -61,3 +61,47 @@ header p {
   font-size: 32px;
   color: #2563eb;
 }
+
+.form-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.form-section h2{
+  margin-bottom: 25px;
+  color: #172554;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 15px;
+  font-size: 15px;
+  outline: none;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #2563eb;
+}
+
+form button {
+  background: #2563eb;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
