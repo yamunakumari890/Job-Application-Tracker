@@ -105,3 +105,32 @@ form button {
 form button:hover {
   background: #1d4ed8;
 }
+
+.applications {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px tbga(0,0,0,0.08);
+}
+
+.application h2{
+  color: #172554;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+#searchInput:focus {
+  border-radius: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.2);
+}
