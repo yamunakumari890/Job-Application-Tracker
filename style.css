@@ -41,6 +41,23 @@ header p {
   margin-bottom: 30px;
 }
 
+#jobForm {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  align-items: center;
+}
+
+#jobForm input,
+#jobForm select {
+  margin-bottom: 0;
+}
+
+#jobForm button {
+  grid-column: span 4;
+  width: fit-content;
+}
+
 .card {
   background: white;
   padding: 25px;
@@ -164,6 +181,21 @@ form button:hover {
 
 @media (max-width: 768px) {
 
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #jobForm {
+        grid-template-columns: 1fr;
+    }
+
+    #jobForm button {
+        grid-column: span 1;
+    }
+}
+
+/* @media (max-width: 768px) {
+
   .deshboard {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -194,4 +226,4 @@ form button:hover {
   .container {
     width: 95%;
   }
-}
+} */
