@@ -134,3 +134,64 @@ form button:hover {
   border-radius: #2563eb;
   box-shadow: 0 0 5px rgba(37, 99, 235, 0.2);
 }
+
+#applicationList {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#applicationList table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+#applicationList th {
+  background: #e2e8f0;
+  color: #172554;
+  padding: 15px;
+  text-align: left;
+}
+
+#applicationList td{
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#applicationList tr:hover {
+  background: #f1f5f9;
+}
+
+@media (max-width: 768px) {
+
+  .deshboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  .form-section,
+  .applications {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .container {
+    width: 95%;
+  }
+}
