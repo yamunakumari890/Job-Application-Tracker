@@ -1,4 +1,4 @@
-let application = [];
+let applications = [];
 
 console.log("job Application Tracker Started!");
 
@@ -12,4 +12,19 @@ const applicationList = document.getElementById("applicationList");
 jobForm.addEventListener("submit", function(event){
   event.preventDefault();
   console.log("Form Submitted!");
+});
+
+jobForm.addEventListener("submit", function(event){
+  event.preventDefault();
+  const application = {
+    id: Date.now(),
+    company: companyInput.value,
+    position: positionInput.value ,
+    date: dateInput.value,
+    status: statusInput.value
+  };
+
+  applications.push(application);
+  console.log(applications);
+  jobForm.reset();
 });
