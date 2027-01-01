@@ -28,3 +28,41 @@ jobForm.addEventListener("submit", function(event){
   console.log(applications);
   jobForm.reset();
 });
+
+function displayApplications() {
+  applicationList.innerHTML = "";
+  if(applications.length === 0) {
+    applicationList.innerHTML = "<p>No applications found!</p>";
+    return;
+  }
+
+  let table =  `
+  <table>
+  <thead>
+    <tr>
+      <th>Company</th>
+      <th>Position</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+
+  </tbody>
+  `;
+
+  applications.forEach(function(app){
+    table += `
+    <tr>
+     <td>${app.company}</td>
+                <td>${app.position}</td>
+                <td>${app.date}</td>
+                <td>${app.status}</td>
+            </tr>
+        `;
+  });
+   table += `
+            </tbody>
+        </table>
+    `;
+
+    applicationList.innerHTML = table;
+}
