@@ -67,7 +67,7 @@ function displayApplications() {
     applicationList.innerHTML = table;
 }
 
-applications.push(appilcation);
+applications.push(applications);
 displayApplications();
 console.log(applications);
 jobForm.reset();
