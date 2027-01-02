@@ -11,11 +11,6 @@ const applicationList = document.getElementById("applicationList");
 
 jobForm.addEventListener("submit", function(event){
   event.preventDefault();
-  console.log("Form Submitted!");
-});
-
-jobForm.addEventListener("submit", function(event){
-  event.preventDefault();
   const application = {
     id: Date.now(),
     company: companyInput.value,
@@ -25,6 +20,7 @@ jobForm.addEventListener("submit", function(event){
   };
 
   applications.push(application);
+displayApplications();
   console.log(applications);
   jobForm.reset();
 });
@@ -43,22 +39,24 @@ function displayApplications() {
       <th>Company</th>
       <th>Position</th>
       <th>Date</th>
+      <th>Status</th>
     </tr>
   </thead>
 
-  </tbody>
+  <tbody>
   `;
 
   applications.forEach(function(app){
     table += `
     <tr>
-     <td>${app.company}</td>
+                <td>${app.company}</td>
                 <td>${app.position}</td>
                 <td>${app.date}</td>
                 <td>${app.status}</td>
             </tr>
         `;
   });
+
    table += `
             </tbody>
         </table>
@@ -67,7 +65,3 @@ function displayApplications() {
     applicationList.innerHTML = table;
 }
 
-applications.push(applications);
-displayApplications();
-console.log(applications);
-jobForm.reset();
